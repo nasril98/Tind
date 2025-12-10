@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: tindapp_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: tindapp
+      MYSQL_USER: tindapp
+      MYSQL_PASSWORD: tindapp_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - tindapp_network
+
+  laravel:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: tindapp_laravel
+    environment:
+      - DB_CONNECTION=mysql
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_DATABASE=tindapp
+      - DB_USERNAME=tindapp
+      - DB_PASSWORD=tindapp_password
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mysql
+    volumes:
+      - ./backend:/app
+    networks:
+      - tindapp_network
+    command: sh -c "cd /app && php artisan migrate --force && php artisan db:seed --force && php artisan serve --host=0.0.0.0"
+
+volumes:
+  mysql_data:
+    driver: local
+
+networks:
+  tindapp_network:
+    driver: bridge

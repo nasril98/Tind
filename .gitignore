@@ -1,0 +1,133 @@
+# Laravel
+backend/vendor/
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/storage/
+backend/bootstrap/cache/
+backend/node_modules/
+backend/npm-debug.log
+backend/yarn-error.log
+backend/public/storage
+backend/public/hot
+backend/storage/logs/
+backend/.DS_Store
+backend/Thumbs.db
+backend/config/app.php.local
+
+# React Native / Expo
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.env.local
+frontend/.env.*.local
+frontend/android/
+frontend/ios/
+frontend/web-build/
+frontend/build/
+frontend/.DS_Store
+frontend/Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.history
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Misc
+.env
+.env.local
+.env.*.local
+.env.backup
+*.log
+*.pot
+*.pyc
+__pycache__
+.cache
+.parcel-cache
+.next
+.nuxt
+dist
+/coverage
+/build
+.vuepress/dist
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Backup files
+*.bak
+*.backup
+*~
+*.swp
+
+# Database backups
+*.sql
+backup_*
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# API Documentation
+backend/storage/api-docs/
+backend/public/api/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Node
+node_modules/
+.npm
+.node-gyp
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Database
+tindapp_database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+uploads/
+public/uploads/
+
+# Config overrides (local development)
+local.config.php
+.env.production.local
+
+# Generated files that shouldn't be committed
+/backend/public/mix-manifest.json
+/backend/public/css/
+/backend/public/js/
+
+# Lock files (optional - uncomment to ignore)
+# package-lock.json
+# composer.lock
